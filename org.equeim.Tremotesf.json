@@ -48,8 +48,8 @@
             "sources": [
                 {
                     "type": "archive",
-                    "url": "https://github.com/yhirose/cpp-httplib/archive/refs/tags/v0.48.0.tar.gz",
-                    "sha256": "d9ed142d319c6e19a961f477257e67f846909ce15288502188df2281941be84e"
+                    "url": "https://github.com/yhirose/cpp-httplib/archive/refs/tags/v0.71.0.tar.gz",
+                    "sha256": "b66e15b68cd154e44192fcf76299d5b13c88a820361b14b48da75702f43a6bd0"
                 }
             ]
         },
@@ -71,8 +71,8 @@
             "sources": [
                 {
                     "type": "archive",
-                    "url": "https://github.com/equeim/tremotesf2/releases/download/2.10.1/tremotesf-2.10.1.tar.zst",
-                    "sha256": "cb2f76054d0567061a33279b12c59782cb29f189f0412c353906a18aa83485af"
+                    "url": "https://github.com/equeim/tremotesf2/releases/download/2.11.0/tremotesf-2.11.0.tar.zst",
+                    "sha256": "06eee256e3e422f474e0a7e8e6278f2f561ce322112c85913861bb5e277a2109"
                 }
             ]
         }
